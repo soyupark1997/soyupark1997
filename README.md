@@ -21,6 +21,15 @@
 
 ---
 
+## 📫 Contact
+
+- Email: mogoa97@naver.com
+- Telegram : @soyuring
+- Kakao : gregorio1997
+- Discord : soyuring97
+
+---
+
 ## 🚀 Projects
 
 ### 🌏 [Kanto](https://github.com/soyupark1997/kanto) — 필리핀 생활 필수 플랫폼
@@ -49,9 +58,6 @@
   <img src="https://img.shields.io/badge/Google_Maps-4285F4?style=flat-square&logo=googlemaps&logoColor=white" />
 </p>
 
-**내가 맡은 부분 (팀장)**
-
-총점 합계 **31점** (규모 17 + 난이도 14) — 4인 중 프로젝트 초석·결제·보안 영역을 리드
 
 핵심 기능
 
@@ -80,7 +86,7 @@
 | 보안 · 인프라 | Supabase 타입 자동생성 파이프라인, Upstash Redis 도입, RLS anon 공개 정보 노출 차단(drop policy), 도배 방지 Server Action(check+insert 원자적), 감사 로그 신뢰성 개선(await 누락 수정), CI lint 게이트 구축 |
 | 칸토고 · 기타 | 칸토고 내 모임 보기, 지도 UI 개선, Google Maps `APIProvider` 싱글턴 리팩터링, 번역 API fallback, Terms 5개 페이지 SSR 전환 |
 
-기능별 참여 비율 (전체 기여도 산정 기준 중 박소유 참여분)
+기능별 참여 비율 
 
 | 기능 | 난이도 | 참여 비율 |
 | --- | --- | --- |
@@ -146,6 +152,3 @@
 
 ---
 
-## 📫 Contact
-
-- Email: mogoa97@naver.com
