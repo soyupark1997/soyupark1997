@@ -34,7 +34,7 @@
 | --- | --- |
 | Email | [mogoa97@naver.com](mailto:mogoa97@naver.com) |
 | Telegram | [@soyuring](https://t.me/soyuring) |
-| KakaoTalk | [gregorio1997](https://qr.kakao.com/talk/gregorio1997) |
+| KakaoTalk | [Gregorio1997](https://qr.kakao.com/talk/Gregorio1997) |
 | Discord | [soyuring97](https://discord.com/users/1455362094131183780) |
 
 
