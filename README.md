@@ -2,8 +2,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Pretendard&size=28&pause=1000&color=2DD4BF&center=true&vCenter=true&width=500&lines=%F0%9F%A6%A1+%ED%8C%8C%EA%B3%A0+%EB%98%90+%ED%8C%8C%EC%84%9C+%EB%81%9D%EA%B9%8C%EC%A7%80+%EC%B1%85%EC%9E%84%EC%A7%84%EB%8B%A4" alt="Typing SVG" />
 
-멋쟁이 사자처럼 프론트엔드 부트캠프 출신 개발자입니다.
-팀 프로젝트에서 리더 역할을 맡아 기획부터 배포까지 책임지는 걸 좋아합니다.
+물러설 곳이 없는 배수진을 친 개발자입니다
 
 </div>
 
