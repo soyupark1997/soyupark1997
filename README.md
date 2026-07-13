@@ -23,10 +23,21 @@
 
 ## 📫 Contact
 
-- Email: mogoa97@naver.com
-- Telegram : @soyuring
-- Kakao : gregorio1997
-- Discord : soyuring97
+<p>
+  <a href="mailto:mogoa97@naver.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://t.me/soyuring"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
+  <a href="https://qr.kakao.com/talk/gregorio1997"><img src="https://img.shields.io/badge/KakaoTalk-FFCD00?style=for-the-badge&logo=kakaotalk&logoColor=000000" alt="KakaoTalk" /></a>
+  <a href="https://discord.com/users/1455362094131183780"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+</p>
+
+| 연락처 | 아이디 |
+| --- | --- |
+| Email | [mogoa97@naver.com](mailto:mogoa97@naver.com) |
+| Telegram | [@soyuring](https://t.me/soyuring) |
+| KakaoTalk | [gregorio1997](https://qr.kakao.com/talk/gregorio1997) |
+| Discord | [soyuring97](https://discord.com/users/1455362094131183780) |
+
+
 
 ---
 
