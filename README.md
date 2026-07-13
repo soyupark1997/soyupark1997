@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Pretendard&size=28&pause=1000&color=2DD4BF&center=true&vCenter=true&width=500&lines=Hi%2C+I'm+%EB%B0%95%EC%86%8C%EC%9C%A0+%F0%9F%91%8B;Frontend+Developer;%EC%82%AC%EC%9A%A9%EC%9E%90%EC%9D%98+%EB%AC%B8%EC%A0%9C%EB%A5%BC+%EC%9B%B9%EC%9C%BC%EB%A1%9C+%ED%92%80%EC%96%B4%EB%83%85%EB%8B%88%EB%8B%A4" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Pretendard&size=28&pause=1000&color=2DD4BF&center=true&vCenter=true&width=500&lines=%F0%9F%A6%A1+%ED%8C%8C%EA%B3%A0+%EB%98%90+%ED%8C%8C%EC%84%9C+%EB%81%9D%EA%B9%8C%EC%A7%80+%EC%B1%85%EC%9E%84%EC%A7%84%EB%8B%A4" alt="Typing SVG" />
 
 멋쟁이 사자처럼 프론트엔드 부트캠프 출신 개발자입니다.
 팀 프로젝트에서 리더 역할을 맡아 기획부터 배포까지 책임지는 걸 좋아합니다.
@@ -20,12 +20,8 @@
   <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=soyupark1997&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=soyupark1997&layout=compact&theme=tokyonight&hide_border=true" alt="Top Langs" height="165" />
-</p>
-
 ---
+
 ## 🚀 Projects
 
 ### 🌏 [Kanto](https://github.com/soyupark1997/kanto) — 필리핀 생활 필수 플랫폼
@@ -33,6 +29,11 @@
 > 중고거래·구인구직·부동산·지도 기반 번개모임을 한 곳에서 제공하는 4인 팀 프로젝트 (팀장)
 
 🔗 [라이브 데모](https://kanto-iota.vercel.app)
+
+### 테스트 계정
+- **이메일:** asdf1234@naver.com
+- **비밀번호:** asdf1234
+
 
 | 항목 | 내용 |
 | --- | --- |
@@ -149,4 +150,3 @@
 ## 📫 Contact
 
 - Email: mogoa97@naver.com
-- Telegram :@soyuring
