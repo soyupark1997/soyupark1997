@@ -2,7 +2,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Pretendard&size=28&pause=1000&color=2DD4BF&center=true&vCenter=true&width=500&lines=%F0%9F%A6%A1+%ED%8C%8C%EA%B3%A0+%EB%98%90+%ED%8C%8C%EC%84%9C+%EB%81%9D%EA%B9%8C%EC%A7%80+%EC%B1%85%EC%9E%84%EC%A7%84%EB%8B%A4" alt="Typing SVG" />
 
-물러설 곳이 없는 배수진을 친 개발자입니다
+
 
 </div>
 
